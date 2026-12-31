@@ -1,2 +1,5 @@
 moviepy
 numpy
+opencv-python-headless
+openai-whisper
+
